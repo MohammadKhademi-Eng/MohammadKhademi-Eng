@@ -1,36 +1,26 @@
-# 👋 Hi, I'm Mohammad Khademi
+### 👋 Hi, I'm Mohammad Khademi
 
-I am a **Dual Master’s Engineer** specializing in the intersection of **Industrial Systems Optimization**, **Digital Twins**, and **Meta-Heuristic Algorithms**. Currently based in Genoa, Italy, my research and professional interests focus on Industry 5.0—bridging the gap between theoretical models and stochastic industrial realities.
-
----
-
-### 🔧 What I Do
-I build **Maintenance-Aware Digital Twins (MADO)** and custom **Genetic Algorithms** to solve complex operational challenges. My work focuses on:
-* **Resilience:** Creating production policies that remain stable under structural parameter drift (aging equipment).
-* **Sustainability:** Using multi-objective optimization to balance profit with energy efficiency and CO2 reduction.
-* **Economic Value:** Maximizing NPV in mining operations through intelligent stockpile management logic.
-
-### 🚀 Core Expertise
-* **Simulation Engineering:** Advanced AnyLogic modeling (Discrete-Event & Agent-Based) with custom Java logic injection.
-* **Optimization Science:** Meta-heuristics (Genetic Algorithms, Scatter Search), OptQuest, and Multi-Criteria Decision Making (MCDM).
-* **Data Analytics:** Monte Carlo verification, statistical hypothesis testing (ANOVA, Kruskal-Wallis), and sensitivity analysis.
-* **Domain Knowledge:** Industrial Safety Engineering, Logistics, and Mining Production Optimization.
-
-### 🎓 Academic Background
-* **M.Sc. in Safety Engineering for Transport, Logistics, and Production** | University of Genoa, Italy.
-* **M.Sc. in Mining Engineering** | University of Kashan.
+I am a Dual M.Sc. Researcher in **Safety Engineering for Transport, Logistics, and Production** (University of Genoa, Italy) and **Mining Engineering** (University of Kashan, 1st-ranked M.Sc. graduate). My work focuses on **discrete-event simulation, prescriptive digital twins, stochastic optimization, and safe supervisory control** for manufacturing, logistics, and resource operations.
 
 ---
 
-### 📫 Let's Connect
-I am currently open to **Ph.D. opportunities, Industrial R&D roles** and technical collaborations in the fields of Industrial Engineering and Operations Research.
+#### 🔬 Core Research & Engineering Projects
+- **🏭 Prescriptive Digital Twin for Low-Carbon Production (MADO Framework — IFAC World Congress 2026):** Evaluated threshold maintenance and flow policies in AnyLogic across 30 Monte Carlo replications under ±20% MTTF/MTTR reliability drift, maintaining a **100% service level** and **2.30 kWh/part** mean energy intensity.
+- **🛡️ Local Supervisory Control with Human-in-the-Loop Authorization (MADO-X2 — IFAC SAFEPROCESS 2027 Submitted):** Built an offline Python/MQTT supervisory loop pairing deterministic drift screening, a local LLM (Llama 3 via Ollama), and an operator approval gate with append-only JSONL audit logging designed to support traceability and human oversight (reflow-oven buffer peak held at **9 parts vs. 41 uncontrolled** on a synthetic overload trace).
+- **⛏️ Multi-Stage Supply Chain & Stockpile Optimization (SSRN Working Paper):** Formulated genetic algorithms with stockpiling strategies that increased case-study **NPV by 2.31% to 9.15%** and extended **mine life by 6 years**, alongside TOPSIS multi-criteria industrial site selection.
 
-* **Google Scholar:** [citations/Mohammad Khademi](https://scholar.google.com/citations?user=LzU_LUUAAAAJ)
-* **LinkedIn:** [linkedin.com/in/mohammadkhademi](https://www.linkedin.com/in/mohammadkhademi/)
-* **Email:** [mohammad.khademimin@gmail.com](mailto:mohammad.khademimin@gmail.com)
+---
 
-![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
-![AnyLogic](https://img.shields.io/badge/AnyLogic-8.9-orange)
-![LangGraph](https://img.shields.io/badge/LangGraph-Agentic_AI-green)
-![EU AI Act](https://img.shields.io/badge/EU_AI_Act-Articles_12%2F13%2F14-red)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Mohammad_Khademi-4285F4?style=flat&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=LzU_LUUAAAAJ)
+#### 🛠️ Technical Stack
+- **Simulation & Digital Twins:** AnyLogic 8.9 (Discrete-Event & Agent-Based Modeling), bottleneck synchronization, Monte Carlo uncertainty analysis
+- **Programming & Industrial Telemetry:** Python (MQTT, OPC UA, FastAPI, LangGraph, PyTorch, Scikit-learn, NumPy), structured JSONL audit logging
+- **Optimization & Statistics:** Genetic Algorithms, OptQuest, Scatter Search, TOPSIS, ANOVA, Confidence Intervals, Markov Decision Processes (MDPs)
+- **Domain Focus:** Industrial Safety Engineering, Supply Chain & Logistics Resilience, Production Control, Mining Systems Optimization
+
+---
+
+#### 🔗 Academic & Professional Profiles
+- **Portfolio Repository:** [Industrial-Optimization-Portfolio](https://github.com/MohammadKhademi-Eng/Industrial-Optimization-Portfolio)
+- **Google Scholar:** [Mohammad Khademi](https://scholar.google.com/citations?user=LzU_LUUAAAAJ)
+- **LinkedIn:** [linkedin.com/in/mohammadkhademi](https://www.linkedin.com/in/mohammadkhademi/)
+- **Contact:** mohammad.khademimin@gmail.com
